@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "920566104963",
+    "project_id": "readaway-68ede",
+    "storage_bucket": "readaway-68ede.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:920566104963:android:b70e53d4640bb3016e2cb6",
+        "android_client_info": {
+          "package_name": "com.example.readaway"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAOU75PZQ3vgbAeUWudTYxVTk4eVxJE_Xw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
