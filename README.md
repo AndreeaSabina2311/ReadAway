@@ -82,36 +82,6 @@ app/src/main/java/com/example/readaway/
 
 ---
 
-## Cerințe și Rulare Locală
-
-### Cerințe preliminare
-- **Android Studio** (versiune compatibilă cu AGP `9.5.0` și Android SDK `37`)
-- **JDK 11** sau mai nou
-- Dispozitiv Android sau emulator cu **Android 7.0 (API 24)+**
-
-### Pași de instalare
-1. Clonează repository-ul:
-   ```bash
-   git clone https://github.com/AndreeaSabina2311/AplicatieSMA.git
-   cd AplicatieSMA
-   ```
-2. Deschide proiectul în **Android Studio** și așteaptă sincronizarea Gradle.
-3. Configurează serviciile externe (dacă folosești propriul proiect Firebase / Cloudinary / Google Books):
-   - Plasează fișierul `google-services.json` în directorul `app/`.
-   - Verifică configurările din `app/src/main/java/com/example/readaway/data/network/ApiKey.kt` și `app/src/main/java/com/example/readaway/data/cloud/CloudinaryManager.kt`.
-4. Rulează aplicația pe un emulator sau dispozitiv fizic folosind butonul **Run** din Android Studio sau comanda:
-   ```bash
-   ./gradlew assembleDebug
-   ```
-
-### Rularea testelor unitare
-```bash
-./gradlew testDebugUnitTest
-```
-Testele acoperă logica motorului de recomandări (`AiRecommendationEngineTest`), player-ul ambiental (`AmbientPlayerManagerTest`) și scanner-ul (`CameraScannerViewModelTest`).
-
----
-
 ## Permisiuni Android utilizate
 - `INTERNET` — autentificare Firebase, sincronizare Firestore, încărcare poze Cloudinary și căutare cărți prin API-uri.
 - `CAMERA` — scanarea codurilor de bare ISBN ale cărților.
